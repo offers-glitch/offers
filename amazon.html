@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07090e">
+<meta name="description" content="Spend on Amazon! — Featured Promotional Offer">
+<title>Spend on Amazon! — Featured Promotional Offer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#07090e;--text:#f7f9fc;--muted:#949cab;--line:rgba(255,255,255,.09);--a:#a9c8ff;--b:#e8effa}
+html{scroll-behavior:smooth}
+body{min-height:100vh;color:var(--text);font-family:Inter,Arial,sans-serif;background:
+radial-gradient(circle at 12% 3%,rgba(110,150,255,.14),transparent 28%),
+radial-gradient(circle at 88% 22%,rgba(180,140,255,.09),transparent 25%),
+linear-gradient(145deg,#050609,#0a0d13 52%,#06080c);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-1;opacity:.17;pointer-events:none;background-image:
+linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:50px 50px}
+.container{width:min(1120px,calc(100% - 30px));margin:auto}
+header{height:78px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900}
+.logo{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;color:#111;
+background:linear-gradient(135deg,#fff,#c7d4e8,#78879d);box-shadow:0 12px 28px rgba(150,180,230,.14)}
+.trust{font-size:9px;color:#aeb7c5;border:1px solid var(--line);padding:8px 11px;border-radius:999px;background:rgba(255,255,255,.03)}
+.trust b{color:#a8c7ff}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:65px;align-items:center;padding:68px 0 48px}
+.kicker{display:inline-flex;align-items:center;gap:8px;padding:8px 11px;border:1px solid rgba(169,200,255,.2);
+background:rgba(169,200,255,.06);border-radius:999px;color:#c7d9f7;font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:1.4px;margin-bottom:20px}
+.kicker i{width:7px;height:7px;border-radius:50%;background:#a9c8ff;box-shadow:0 0 14px #a9c8ff}
+h1{font-size:clamp(44px,6.3vw,74px);line-height:.98;letter-spacing:-3.8px;font-weight:900;margin-bottom:20px}
+h1 span{background:linear-gradient(100deg,#fff,#c1d0e5 50%,#8da2bf);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.lead{color:#9ba4b2;max-width:610px;font-size:15px;line-height:1.85;margin-bottom:24px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:25px}
+.pills span{padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.025);color:#aeb7c4;font-size:9px}
+.pills b{color:#fff}
+.label{font-size:9px;color:#707988;text-transform:uppercase;letter-spacing:1.3px;font-weight:900;margin-bottom:9px}
+.buttons{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.btn{position:relative;min-height:61px;border-radius:15px;display:flex;align-items:center;justify-content:center;gap:8px;
+text-decoration:none;color:#111318;background:linear-gradient(145deg,#fff,#d9e2ef);font-size:10px;font-weight:900;
+box-shadow:0 15px 30px rgba(140,170,210,.09);transition:.22s}
+.btn:hover{transform:translateY(-4px);background:#fff}
+.btn small{display:block;font-size:7px;opacity:.58;margin-top:3px}
+.btn.recommended{outline:2px solid #8ff0bf;outline-offset:3px}
+.btn.recommended:after{content:"YOUR DEVICE";position:absolute;top:-8px;right:7px;padding:4px 7px;border-radius:999px;
+background:#111;color:#8ff0bf;font-size:7px;letter-spacing:.6px}
+.art{min-height:475px;display:grid;place-items:center;position:relative}
+.art-card{width:min(390px,100%);height:430px;border-radius:31px;position:relative;overflow:hidden;
+background:
+radial-gradient(circle at 70% 22%,rgba(255,255,255,.28),transparent 17%),
+linear-gradient(145deg,#202632,#0c1017 55%,#07090e);
+border:1px solid rgba(255,255,255,.13);box-shadow:0 45px 90px rgba(0,0,0,.48);transform:rotate(2.5deg)}
+.art-card:before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;right:-120px;top:-100px;
+border:1px solid rgba(255,255,255,.16);box-shadow:0 0 0 35px rgba(255,255,255,.035),0 0 0 75px rgba(255,255,255,.025)}
+.big-icon{position:absolute;inset:0;display:grid;place-items:center;font-size:105px;filter:drop-shadow(0 30px 35px rgba(0,0,0,.35))}
+.amount{position:absolute;left:30px;bottom:29px;font-size:58px;line-height:1;font-weight:900;letter-spacing:-3px}
+.caption{position:absolute;left:32px;top:28px;font-size:9px;text-transform:uppercase;letter-spacing:2px;color:#aab5c5;font-weight:900}
+.float{position:absolute;padding:11px 13px;border:1px solid var(--line);border-radius:15px;background:rgba(10,13,18,.88);
+backdrop-filter:blur(15px);box-shadow:0 18px 40px rgba(0,0,0,.3);font-size:9px}
+.float b{display:block;margin-bottom:3px}.float span{color:#7f8998}
+.f1{left:-5px;bottom:38px}.f2{right:-5px;top:42px}
+.section{padding:55px 0 0}
+.head{text-align:center;max-width:670px;margin:0 auto 27px}
+.eyebrow{color:#a9c8ff;font-size:9px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px}
+h2{font-size:34px;letter-spacing:-1.5px;margin-bottom:9px}
+.head p{color:#7f8998;font-size:12px;line-height:1.7}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.step{padding:22px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.025)}
+.num{width:38px;height:38px;display:grid;place-items:center;border-radius:11px;background:linear-gradient(145deg,#fff,#aebbd0);
+color:#111;font-size:10px;font-weight:900;margin-bottom:15px}
+.step h3{font-size:14px;margin-bottom:7px}.step p{font-size:11px;color:#7e8897;line-height:1.7}
+.disclosure{margin:45px auto 0;padding:18px 20px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.018);
+color:#697382;text-align:center;font-size:9px;line-height:1.75;max-width:780px}
+footer{padding:34px 0 50px;text-align:center;color:#535d6c;font-size:9px;line-height:1.7}
+@media(max-width:850px){.hero{grid-template-columns:1fr;text-align:center;padding-top:42px;gap:28px}.lead{margin-left:auto;margin-right:auto}
+.pills{justify-content:center}.art{min-height:420px}.steps{grid-template-columns:1fr}}
+@media(max-width:580px){.container{width:calc(100% - 24px)}header{height:68px}.trust{font-size:8px}
+h1{font-size:44px;letter-spacing:-2.5px}.lead{font-size:14px}.buttons{grid-template-columns:1fr}
+.art{min-height:360px}.art-card{height:350px}.big-icon{font-size:82px}.amount{font-size:49px}.float{transform:scale(.84)}
+.f1{left:-8px}.f2{right:-8px}}
+</style>
+</head>
+<body>
+<header class="container">
+ <div class="brand"><div class="logo">✦</div><span>Premium Rewards</span></div>
+ <div class="trust">● <b>Independent promotional page</b></div>
+</header>
+
+<main>
+<section class="container hero">
+ <div>
+  <div class="kicker"><i></i>Featured shopping opportunity</div>
+  <h1>Spend on <span>Amazon.</span><br>Explore the offer.</h1>
+  <p class="lead">Explore this shopping-focused promotional opportunity and review the requirements available for your device. Select your platform below to continue.</p>
+  <div class="pills">
+   <span><b>Desktop</b> supported</span>
+   <span><b>Android</b> supported</span>
+   <span><b>Apple iOS</b> supported</span>
+  </div>
+  <div class="label">Select your device</div>
+  <div class="buttons">
+   <a class="btn" data-device="desktop" href="https://rileymarker.com/show.php?l=0&u=2471700&id=75046&tracking_id=dsksimmofh54" target="_blank" rel="noopener noreferrer">🖥️ <span>Desktop<small>Continue</small></span></a>
+   <a class="btn" data-device="android" href="https://rileymarker.com/show.php?l=0&u=2471700&id=75048&tracking_id=adspid34anroid" target="_blank" rel="noopener noreferrer">🤖 <span>Android<small>Continue</small></span></a>
+   <a class="btn" data-device="ios" href="https://rileymarker.com/show.php?l=0&u=2471700&id=75047&tracking_id=iosadsffb" target="_blank" rel="noopener noreferrer"> <span>Apple iOS<small>Continue</small></span></a>
+  </div>
+ </div>
+ <div class="art">
+  <div class="art-card">
+   <div class="caption">Featured opportunity</div>
+   <div class="big-icon">🛍️</div>
+   <div class="amount">SHOP</div>
+  </div>
+  <div class="float f1"><b>Device matched</b><span>Choose the platform you use</span></div>
+  <div class="float f2"><b>Next step</b><span>Review the offer requirements</span></div>
+ </div>
+</section>
+
+<section class="container section">
+ <div class="head">
+  <div class="eyebrow">How it works</div>
+  <h2>Clear. Simple. Transparent.</h2>
+  <p>This page is designed to give visitors the information they need before continuing to the promotional destination.</p>
+ </div>
+ <div class="steps">
+  <div class="step"><div class="num">01</div><h3>Choose your device</h3><p>Choose Desktop, Android, or Apple iOS to use the matching destination.</p></div>
+  <div class="step"><div class="num">02</div><h3>Open the promotional flow</h3><p>Continue only if the featured opportunity is relevant to you and review the information shown.</p></div>
+  <div class="step"><div class="num">03</div><h3>Follow the requirements</h3><p>Complete only the steps you are comfortable with and follow the applicable eligibility rules.</p></div>
+ </div>
+ <div class="disclosure">
+  Amazon is a trademark of its respective owner. This is an independent promotional landing page. This page is an independent promotional landing page and is not an official website of the featured brand or advertiser.
+  Advertising claims and destination requirements should be reviewed before launch.
+ </div>
+</section>
+</main>
+
+<footer class="container">
+ © 2026 Premium Rewards. All rights reserved.<br>
+ Independent promotional landing page.
+</footer>
+
+<script>
+(function(){
+ const ua=navigator.userAgent||"";
+ const device=/iPhone|iPad|iPod/i.test(ua)?"ios":(/Android/i.test(ua)?"android":"desktop");
+ document.querySelectorAll("[data-device]").forEach(function(el){
+   if(el.dataset.device===device) el.classList.add("recommended");
+ });
+})();
+</script>
+</body>
+</html>
